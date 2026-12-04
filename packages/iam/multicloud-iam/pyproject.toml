@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multicloud-py-iam"
-version = "0.1.9"
+version = "0.1.10"
 license = "Apache-2.0"
 description = "Cloud-agnostic IAM identity management client for the python-multicloud SDK. Pair with a provider package (multicloud-iam-aws / -gcp) for actual cloud calls."
 readme = {text = "MultiCloud Python SDK package.", content-type = "text/markdown"}
@@ -14,7 +14,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "multicloud-py-common>=0.1.9",
+    "multicloud-py-common>=0.1.10",
 ]
 
 [project.urls]

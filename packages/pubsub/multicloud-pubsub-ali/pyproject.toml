@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multicloud-py-pubsub-ali"
-version = "0.1.9"
+version = "0.1.10"
 license = "Apache-2.0"
 description = "Ali MNS provider for multicloud-pubsub (placeholder; implementation pending)."
 readme = {text = "MultiCloud Python SDK package.", content-type = "text/markdown"}
@@ -14,7 +14,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "multicloud-py-pubsub>=0.1.9",
+    "multicloud-py-pubsub>=0.1.10",
 ]
 
 [project.urls]
