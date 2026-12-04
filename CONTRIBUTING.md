@@ -29,11 +29,7 @@ uv run black --check packages tests
 uv run isort --check-only packages tests
 ```
 
-CI tests Python 3.10 through 3.13. Python 3.14 is temporarily excluded while the
-two AWS Blob version-copy recordings' malformed base64 headers are repaired;
-restore its CI job after validating those recordings on all tested versions.
-This temporary CI exception does not change package Python-version metadata.
-The required `test` check succeeds only when
+CI tests Python 3.10 through 3.14. The required `test` check succeeds only when
 every runtime, formatting/version checks, benchmark smoke tests and package
 validation pass. On Python 3.12, CI also
 enforces **90% total SDK line coverage** across unit and replay tests:
@@ -85,8 +81,10 @@ by Release Please. Existing dependency-update PRs may need a maintainer to
 retitle them before merging.
 
 The `main` ruleset requires one eligible review, resolved review threads, an
-up-to-date branch and successful CI, documentation, title, security and CLA
-checks, without an admin bypass. New changes dismiss old approvals. Code-owner
+up-to-date branch and successful `test`, documentation `build`,
+`conventional-title`, `zizmor`, `Credential Scanning Analysis` and `salesforce-cla`
+checks, without an admin bypass. SAST remains enabled as an advisory check and
+does not block merging. New changes dismiss old approvals. Code-owner
 review is separate and is not enabled merely by adding a CODEOWNERS file.
 
 The existing `conventional-title` PR check validates proposed validator changes.
