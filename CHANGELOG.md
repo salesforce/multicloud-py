@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/salesforce/multicloud-py/compare/multicloud-py-v0.1.9...multicloud-py-v0.1.10) (2026-12-04)
+
+
+### Bug Fixes
+
+* **blob:** Repair binary copy headers for Python 3.14 replay ([#53](https://github.com/salesforce/multicloud-py/issues/53)) ([7abbbd1](https://github.com/salesforce/multicloud-py/commit/7abbbd185981eccac7affa37a665037f5f586684))
+
 ## [0.1.9](https://github.com/salesforce/multicloud-py/compare/multicloud-py-v0.1.8...multicloud-py-v0.1.9) (2026-09-25)
 
 
