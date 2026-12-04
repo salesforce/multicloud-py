@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multicloud-py-docstore-gcp-firestore"
-version = "0.1.9"
+version = "0.1.10"
 license = "Apache-2.0"
 description = "GCP Firestore provider for multicloud-docstore."
 readme = {text = "MultiCloud Python SDK package.", content-type = "text/markdown"}
@@ -14,8 +14,8 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "multicloud-py-docstore>=0.1.9",
-    "multicloud-py-gcp-common>=0.1.9",
+    "multicloud-py-docstore>=0.1.10",
+    "multicloud-py-gcp-common>=0.1.10",
     "google-cloud-firestore>=2.13.0",
     "google-api-core>=2.10.0",
 ]

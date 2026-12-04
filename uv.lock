@@ -1854,7 +1854,7 @@ wheels = [
 
 [[package]]
 name = "multicloud-py-aws-common"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/common/multicloud-aws-common" }
 dependencies = [
     { name = "boto3" },
@@ -1882,7 +1882,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-blob"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/blob/multicloud-blob" }
 dependencies = [
     { name = "multicloud-py-common" },
@@ -1906,7 +1906,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-blob-ali"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/blob/multicloud-blob-ali" }
 dependencies = [
     { name = "multicloud-py-blob" },
@@ -1930,7 +1930,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-blob-aws"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/blob/multicloud-blob-aws" }
 dependencies = [
     { name = "boto3" },
@@ -1964,7 +1964,7 @@ provides-extras = ["dev", "async"]
 
 [[package]]
 name = "multicloud-py-blob-gcp"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/blob/multicloud-blob-gcp" }
 dependencies = [
     { name = "google-auth" },
@@ -2000,7 +2000,7 @@ provides-extras = ["dev", "async"]
 
 [[package]]
 name = "multicloud-py-common"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/common/multicloud-common" }
 
 [package.optional-dependencies]
@@ -2020,7 +2020,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-docstore"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/docstore/multicloud-docstore" }
 dependencies = [
     { name = "multicloud-py-common" },
@@ -2044,7 +2044,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-docstore-aws"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/docstore/multicloud-docstore-aws" }
 dependencies = [
     { name = "boto3" },
@@ -2074,7 +2074,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-docstore-gcp-firestore"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/docstore/multicloud-docstore-gcp-firestore" }
 dependencies = [
     { name = "google-api-core" },
@@ -2104,7 +2104,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-gcp-common"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/common/multicloud-gcp-common" }
 dependencies = [
     { name = "google-auth" },
@@ -2130,7 +2130,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-iam"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/iam/multicloud-iam" }
 dependencies = [
     { name = "multicloud-py-common" },
@@ -2154,7 +2154,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-iam-aws"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/iam/multicloud-iam-aws" }
 dependencies = [
     { name = "boto3" },
@@ -2184,7 +2184,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-iam-gcp"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/iam/multicloud-iam-gcp" }
 dependencies = [
     { name = "google-auth" },
@@ -2216,7 +2216,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-pubsub"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/pubsub/multicloud-pubsub" }
 dependencies = [
     { name = "multicloud-py-common" },
@@ -2240,7 +2240,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-pubsub-ali"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/pubsub/multicloud-pubsub-ali" }
 dependencies = [
     { name = "multicloud-py-pubsub" },
@@ -2264,7 +2264,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-pubsub-aws"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/pubsub/multicloud-pubsub-aws" }
 dependencies = [
     { name = "boto3" },
@@ -2294,7 +2294,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-pubsub-gcp"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/pubsub/multicloud-pubsub-gcp" }
 dependencies = [
     { name = "google-auth" },
@@ -2324,7 +2324,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-sts"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/sts/multicloud-sts" }
 dependencies = [
     { name = "multicloud-py-common" },
@@ -2348,7 +2348,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-sts-ali"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/sts/multicloud-sts-ali" }
 dependencies = [
     { name = "multicloud-py-sts" },
@@ -2372,7 +2372,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-sts-aws"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/sts/multicloud-sts-aws" }
 dependencies = [
     { name = "boto3" },
@@ -2402,7 +2402,7 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "multicloud-py-sts-gcp"
-version = "0.1.9"
+version = "0.1.10"
 source = { editable = "packages/sts/multicloud-sts-gcp" }
 dependencies = [
     { name = "google-auth" },

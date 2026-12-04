@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multicloud-py-sts-gcp"
-version = "0.1.9"
+version = "0.1.10"
 license = "Apache-2.0"
 description = "Google Cloud IAM provider for multicloud-sts."
 readme = {text = "MultiCloud Python SDK package.", content-type = "text/markdown"}
@@ -14,8 +14,8 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "multicloud-py-sts>=0.1.9",
-    "multicloud-py-gcp-common>=0.1.9",
+    "multicloud-py-sts>=0.1.10",
+    "multicloud-py-gcp-common>=0.1.10",
     "google-auth>=2.0.0",
     "google-cloud-iam>=2.0.0",
 ]

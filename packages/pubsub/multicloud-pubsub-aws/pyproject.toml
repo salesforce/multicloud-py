@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "multicloud-py-pubsub-aws"
-version = "0.1.9"
+version = "0.1.10"
 license = "Apache-2.0"
 description = "AWS SNS/SQS provider for multicloud-pubsub."
 readme = {text = "MultiCloud Python SDK package.", content-type = "text/markdown"}
@@ -14,8 +14,8 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "multicloud-py-pubsub>=0.1.9",
-    "multicloud-py-aws-common>=0.1.9",
+    "multicloud-py-pubsub>=0.1.10",
+    "multicloud-py-aws-common>=0.1.10",
     "boto3>=1.18.0",
     "botocore>=1.21.0",
 ]
